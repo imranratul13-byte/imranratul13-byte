@@ -145,8 +145,8 @@ I'm continuously improving these projects and expanding my practical knowledge.
 ## 📫 Connect With Me
 
 - 📧 Email: imranratul13@gmail.com
-- 💻 GitHub: [Explore My Repositories](https://github.com/YOUR-GITHUB-USERNAME)
-- 💼 LinkedIn: YOUR-LINKEDIN-URL
+- 💻 GitHub: imranratul13-byte
+- 💼 LinkedIn: (https://www.linkedin.com/in/imran-uddin-1663a2449/)
 - 🌐 Portfolio: YOUR-PORTFOLIO-URL
 
 ---
