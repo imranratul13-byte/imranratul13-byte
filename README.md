@@ -1,292 +1,296 @@
 
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-# 👋 Hi, I'm Imran Uddin
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080C20,50:123B70,100:00CFFF&height=230&section=header&text=IMRAN%20UDDIN&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20C%23%20%26%20.NET&descSize=19&descAlignY=60&animation=fadeIn" width="100%"/>
 
-### Aspiring Full Stack Developer | C# & .NET Developer
+# 👋 HELLO, WORLD! I'M IMRAN UDDIN
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;C%23+%7C+.NET+Developer;ASP.NET+Core+%7C+SQL+Server;Passionate+Problem+Solver;Always+Learning+New+Technologies" alt="Typing SVG" />
+### 🚀 ASPIRING FULL STACK DEVELOPER
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=imranratul13-byte&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/imranratul13-byte?label=Followers&style=social" alt="GitHub Followers"/>
-</p>
+**Turning Ideas Into Code | Building Solutions | Growing Every Day**
 
-<p>
-  <a href="https://github.com/imranratul13-byte">
-    <img src="https://img.shields.io/github/stars/imranratul13-byte?style=social" alt="GitHub Stars"/>
-  </a>
-  <a href="https://github.com/imranratul13-byte">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=flat-square&logo=google-chrome" alt="Portfolio"/>
-  </a>
-</p>
+🇧🇩 **Dhaka, Bangladesh**
+
+<a href="https://github.com/imranratul13-byte">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/imran-uddin-1663a2449/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:imranratul13@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+<a href="https://imranratul13-byte.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-00BFFF?style=for-the-badge&logo=googlechrome"/>
+</a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=C%23+%26+.NET+Developer;ASP.NET+Core+Enthusiast;SQL+Server+Learner;Frontend+Web+Developer;Future+Full+Stack+Developer"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00CFFF,100:123B70&height=3" width="85%"/>
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+# 👨‍💻 ABOUT ME
 
-## 🧠 About Me
+### Building My Future Through Technology
+
+Hello! I'm **Imran Uddin**, an aspiring **Full Stack Developer** from Bangladesh.
+
+I have an academic background in **Business Administration and Marketing**, and a growing passion for software development, programming, database management and modern web technologies.
+
+I enjoy learning new technologies, solving programming problems and developing practical applications.
+
+### 🎯 WHAT I'M CURRENTLY DOING
+
+- 💻 Strengthening C# programming and OOP concepts.
+- ⚙️ Learning .NET and ASP.NET Core development.
+- 🗄️ Practicing Microsoft SQL Server and database design.
+- 🌐 Building responsive websites with HTML, CSS and JavaScript.
+- 🔧 Developing practical software projects.
+- 📚 Improving problem-solving and development skills.
+- 🤝 Connecting with developers and the programming community.
+
+### 💻 MY DEVELOPER IDENTITY
 
 ```csharp
-namespace ImranUddin
+namespace ImranUddin.Developer
 {
-    public class Developer
+    public class DeveloperProfile
     {
         public string Name { get; } = "Imran Uddin";
-        public string Role { get; } = "Aspiring Full Stack Developer";
-        public string Location { get; } = "📍 Bangladesh";
-        public string GitHub { get; } =
-            "imranratul13-byte";
 
-        public string[] CurrentFocus { get; } =
+        public string Role { get; } =
+            "Aspiring Full Stack Developer";
+
+        public string Location { get; } =
+            "Dhaka, Bangladesh";
+
+        public string[] Technologies { get; } =
         {
-            "C# & .NET Development",
-            "ASP.NET Core & ASP.NET MVC",
-            "SQL Server & Database Design",
-            "JavaScript & Frontend Development",
-            "Full Stack Web Applications"
+            "C#", ".NET", "ASP.NET Core",
+            "JavaScript", "SQL Server"
         };
 
-        public string[] Interests { get; } =
-        {
-            "💻 Software Development",
-            "🌐 Web Application Development",
-            "🗄️ Database Management",
-            "📚 Continuous Learning",
-            "🚀 Problem Solving"
-        };
+        public string Passion { get; } =
+            "Software Development";
 
-        public string LifePhilosophy =>
-            "Keep Learning, Keep Building, Keep Growing! 🚀";
+        public string Mission { get; } =
+            "Learn, Build, Innovate and Grow";
     }
 }
 ```
 
+**MY MISSION:** Transform knowledge into practical applications, strengthen my programming skills and grow into a skilled professional software developer.
+
 ---
 
-<!-- ================= TECH STACK ================= -->
-
-## 🛠️ Tech Stack & Expertise
+# 🛠️ TECHNICAL SKILLS & TECHNOLOGIES
 
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cs,js,html,css,sql" />
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
 ### 🌐 Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
 </p>
 
-### ⚙️ Backend & Frameworks
+### ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=dotnet,cs" />
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 </p>
-
-- C#
-- .NET
-- ASP.NET Core
-- ASP.NET MVC
-- ASP.NET Web API
-- Entity Framework
-- ADO.NET
 
 ### 🗄️ Database Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
 </p>
 
-- Microsoft SQL Server
-- T-SQL
-- Database Design
-- Stored Procedures
-- Views & Triggers
-- Functions & Indexes
-
-### 🧰 Tools & IDEs
+### 🔧 Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" />
+<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
-- Visual Studio
-- Visual Studio Code
-- Git & GitHub
-- SQL Server Management Studio
-- Postman
+### 📊 Office Applications
+
+<p>
+<img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white"/>
+</p>
 
 ---
 
-<!-- ================= LEARNING ================= -->
+# 📚 MY LEARNING JOURNEY
 
-## 📚 Currently Learning
-
-- Advanced C# Programming
-- Object-Oriented Programming (OOP)
-- ASP.NET Core Web Development
-- Entity Framework Core
-- JavaScript & DOM Manipulation
-- Responsive Web Design
-- Database Optimization
-
----
-
-<!-- ================= PROJECTS ================= -->
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🚗 Vehicle Information Management System</h3>
-<div align="center">
-<p>C# Console Application</p>
-<p>OOP | Inheritance | Polymorphism | Abstraction | Interfaces | Collections</p>
-</div>
-</td>
-
-<td width="50%">
-<h3 align="center">📦 Supply Chain Management System</h3>
-<div align="center">
-<p>C# Console Application</p>
-<p>Factory Pattern | Repository Pattern | OOP | Collections</p>
-</div>
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-<h3 align="center">🎓 Madrasa Management System</h3>
-<div align="center">
-<p>Microsoft SQL Server</p>
-<p>Stored Procedures | Functions | Views | Triggers | ER Diagram</p>
-</div>
-</td>
-
-<td width="50%">
-<h3 align="center">📚 Student Management System</h3>
-<div align="center">
-<p>ASP.NET MVC | Entity Framework | SQL Server</p>
-<p>Student Information | Database Management</p>
-</div>
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-<h3 align="center">📊 Inventory Management System</h3>
-<div align="center">
-<p>C# | SQL Server</p>
-<p>Product Management | Stock Management</p>
-</div>
-</td>
-
-<td width="50%">
-<h3 align="center">🌐 Personal Portfolio Website</h3>
-<div align="center">
-<p>HTML | CSS | JavaScript | Bootstrap</p>
-<p>Responsive Design | Personal Branding</p>
-</div>
-</td>
-</tr>
-</table>
+| Technology | Learning Focus |
+|:---|:---|
+| **C#** | Programming Fundamentals & OOP |
+| **.NET** | .NET Framework & .NET Core |
+| **ASP.NET Core** | MVC & Web Applications |
+| **SQL Server** | Database Design & Management |
+| **JavaScript** | DOM, Events & Dynamic Websites |
+| **HTML5 & CSS3** | Modern Responsive Web Design |
+| **Bootstrap** | Responsive UI Development |
+| **Entity Framework** | Database Connectivity |
+| **Web API** | RESTful API Development |
+| **Git & GitHub** | Version Control & Collaboration |
 
 ---
 
-<!-- ================= GITHUB ANALYTICS ================= -->
+# 🚀 PROJECTS & PRACTICAL DEVELOPMENT
 
-## 📊 GitHub Analytics
+### Building Real-World Software Solutions
 
-<div align="center">
+I practice software development by working on academic and personal projects.
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=imranratul13-byte&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+| Project | Technologies |
+|:---|:---|
+| 🚗 Vehicle Information Management System | C#, OOP |
+| 📦 Supply Chain Management System | C#, OOP, Design Patterns |
+| 🕌 Madrasa Management System | Microsoft SQL Server |
+| 📊 Inventory Management System | C#, SQL Server |
+| 🌐 Personal Portfolio Website | HTML, CSS, JavaScript, Bootstrap |
+| 🎓 Student Management System | C#, SQL Server |
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imranratul13-byte&layout=compact&theme=tokyonight&hide_border=true" />
+### My Development Interests
 
-</div>
+- Object-Oriented Programming
+- Database Management Systems
+- Software Architecture
+- Responsive Web Applications
+- CRUD Applications
+- RESTful API Development
 
-<div align="center">
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=imranratul13-byte&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<!-- ================= TROPHIES ================= -->
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=imranratul13-byte&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-
-</div>
+**I believe in learning by building practical applications.**
 
 ---
 
-<!-- ================= EDUCATION ================= -->
+# 🎓 ACADEMIC BACKGROUND
 
-## 🎓 Education & Professional Development
-
-| Institution / Program | Area | Focus |
-|---|---|---|
-| IsDB-BISEW IT Scholarship Program | IT Training | Software Development |
-| Programming & Development Training | C# & .NET | Application Development |
-| Academic Education | As per CV | Academic Background |
+| Qualification | Institution | Result |
+|:---|:---|:---|
+| **MBA in Marketing** | Tejgaon College, National University | CGPA 3.00 / 4.00 |
+| **BBA in Marketing** | Khilgaon Model University College, National University | CGPA 2.71 / 4.00 |
+| **HSC – Business Studies** | Khilgaon Ideal College | GPA 4.10 |
+| **SSC – Business Studies** | City Corporation Adarsha High School | GPA 3.69 |
 
 ---
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
+# 💡 PROFESSIONAL SKILLS
 
-## 🐍 Contribution Snake
+- 🤝 Communication and Interpersonal Skills
+- 👥 Teamwork and Collaboration
+- 🧠 Problem-Solving Mindset
+- 🔄 Adaptability and Willingness to Learn
+- ⏰ Time Management
+- 🎯 Responsibility and Professionalism
+- 📈 Continuous Personal Development
+
+---
+
+# 🗣️ LANGUAGE PROFICIENCY
+
+| Language | Proficiency |
+|:---|:---|
+| Bangla | Good |
+| English | Good |
+
+---
+
+# 🎯 MY CAREER GOALS
+
+- 🚀 Become a professional Full Stack Developer.
+- 💻 Strengthen C# and Object-Oriented Programming.
+- ⚙️ Master ASP.NET Core and Web API development.
+- 🗄️ Improve SQL Server and database development skills.
+- 🌐 Build modern and responsive web applications.
+- 🔧 Develop practical software solutions.
+- 🤝 Contribute to open-source projects.
+- 📚 Keep learning new technologies every day.
+
+---
+
+# 📊 GITHUB ANALYTICS
+
+### My Coding Activity & Development Journey
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/imranratul13-byte/imranratul13-byte/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=imranratul13-byte&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imranratul13-byte&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=imranratul13-byte&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=imranratul13-byte&label=PROFILE%20VIEWS&color=00CFFF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
+# 🌐 CONNECT WITH ME
 
-## 📬 Let's Connect
+### Let's Connect, Collaborate & Build Something Amazing!
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:imranratul13@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/imranratul13-byte">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/imran-uddin-1663a2449/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://imranratul13-byte.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="https://www.facebook.com/imranuddin.ratul.1">
-<img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+<img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ================= FOOTER ================= -->
-
 <div align="center">
 
-### ✨ "Great developers are not born. They are built through curiosity, consistency, and code." 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:123B70,100:080C20&height=150&section=footer&text=THANKS%20FOR%20VISITING!&fontSize=28&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-**Imran Uddin | Aspiring Full Stack Developer | Bangladesh**
+# ⭐ ALWAYS LEARNING
 
-⭐ Thanks for visiting my GitHub profile!
+### ALWAYS BUILDING | ALWAYS IMPROVING
+
+**Code With Passion | Create With Purpose | Grow With Consistency**
+
+*Thanks for visiting my GitHub Profile!*
 
 </div>
